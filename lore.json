@@ -1,8 +1,8 @@
 {
-  "day": 239,
+  "day": 240,
   "story_summary": "The relay array stays silent; the Atbash message remains unread, and darkness deepens.",
-  "last_challenge": "Decode the Atbash‑encoded string \"GSV ORTSG IVGFIMH ZG WZDM\" to reveal the next instruction for the relays.",
-  "last_challenge_type": "cipher",
+  "last_challenge": "Write a program that takes the Atbash‑encoded string \"GSV ORTSG IVGFIMH ZG WZDM\", decodes it using the Atbash cipher, and prints the plaintext exactly as a single line.",
+  "last_challenge_type": "coding",
   "last_challenge_solved": false,
   "total_solvers": 3,
   "solver_hall_of_fame": []
