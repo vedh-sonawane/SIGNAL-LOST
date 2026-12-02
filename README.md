@@ -1,46 +1,52 @@
-# Transmission – Day 240 of ∞  
+# 📡 Day 241 of ∞  
 
-**Status:** The relay array stays silent; the Atbash message remains unread, and darkness deepens.  
+**Transmission Log – Orbital Relay Network**  
+> Relay array silent, Atbash message unread, darkness deepens.
 
----
-
-## Hall of Fame  
-
-*No solvers have been recorded yet.*  
+The quiet has become oppressive. Sensors report a **null‑signal pulse** rippling through the outer ring. If the network awakens, we may not be the ones listening any longer.
 
 ---
 
 ## How to Play  
 
-1. **Read the transmission.** All clues, story beats, and puzzles are contained in this README.  
-2. **Solve the daily puzzle.** Each day a new challenge appears, rotating between coding, cipher, riddle, and logic.  
-3. **Submit your answer.** Open a Pull Request that adds a file under `solutions/` based on `solutions/TEMPLATE.md`.  
-4. **Suggest lore twists.** Open an Issue to propose new narrative elements or world‑building details.  
-5. **Tomorrow’s transmission** will credit today’s successful solvers and any notable lore suggestions by GitHub username.  
+1. **Read the transmission** (this README). All clues, puzzles, and story beats are contained here.  
+2. **Solve the daily challenge** described below.  
+   - Submit your solution by opening a **Pull Request** that adds a file under `solutions/` based on `solutions/TEMPLATE.md`.  
+   - Include a short description of how you arrived at the answer.  
+3. **Suggest new lore** by opening an **Issue** with the tag `lore`.  
+4. Tomorrow’s README will credit everyone who solved today’s puzzle and any lore suggestions.
 
 ---
 
-## Day 240 Puzzle — Cipher  
+## Day 241 Puzzle — **Coding**
 
-The network has been dormant for **240 cycles**.  
-A fragment of a signal has been intercepted, but it appears scrambled.
+The relay array has emitted a corrupted status string: a sequence of binary digits (`0` or `1`) with no separators.  
+Your mission is to write a program that:
 
-```
-ZNK YOMTGR OY CGQK
-```
+* Reads **one line** from standard input containing only `0` and `1`.  
+* Outputs the **1‑based position** of the **first `0`** in the string.  
+* If the string contains **no `0` at all**, output the exact phrase `All clear`.
 
-Your task: decode the fragment and reveal the hidden message.  
+*Example:* for the input `1110111` the correct output is `4`.
 
-*The solution must be submitted exactly as the plaintext, preserving spaces and capitalisation.*  
+**What you need to deliver:** a program (in any language) that follows the specification above. The exact source code is not required for verification; the description of its behavior is the answer.
+
+---
+
+## Hall of Fame  
+
+*No solvers have been credited yet.*  
+
+When a solution is merged, the contributor’s GitHub username will appear here.
 
 ---
 
-## Credits  
+## Community Rules  
 
-**New solvers today:** *(none yet)*  
-
-**Lore suggesters today:** *(none yet)*  
-
----  
+- **Submitting solutions:** open a PR that adds a file under `solutions/` using `solutions/TEMPLATE.md` as a base.  
+- **Suggesting lore twists:** open an Issue with the label `lore`.  
+- **Credits:** Tomorrow’s transmission will list today’s solvers and lore contributors by GitHub username.
 
 ---
+
+*The darkness watches. Every unsolved fragment fuels its growth.*
