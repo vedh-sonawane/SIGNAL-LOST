@@ -1,8 +1,8 @@
 {
-  "day": 242,
+  "day": 243,
   "story_summary": "Relay array silent, Atbash message unread, darkness deepens.",
-  "last_challenge": "Write a program that reads a single line of binary digits and outputs the 1‑based index of the first '0'; if none exist, output 'All clear'.",
-  "last_challenge_type": "coding",
+  "last_challenge": "Decode the ROT13 message: 'GUR FVTVNA JNVGF' to reveal the next instruction.",
+  "last_challenge_type": "cipher",
   "last_challenge_solved": false,
   "total_solvers": 3,
   "solver_hall_of_fame": []
