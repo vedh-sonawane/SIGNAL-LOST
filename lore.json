@@ -1,8 +1,8 @@
 {
-  "day": 243,
-  "story_summary": "Relay array silent, Atbash message unread, darkness deepens.",
-  "last_challenge": "Decode the ROT13 message: 'GUR FVTVNA JNVGF' to reveal the next instruction.",
-  "last_challenge_type": "cipher",
+  "day": 244,
+  "story_summary": "Relay array silent, Atbash message unread, darkness deepens. Yesterday's cipher went unanswered, the network's silence grows louder.",
+  "last_challenge": "Write a program that reads a space‑separated list of binary numbers (8‑bit groups) and outputs the decoded ASCII string, ignoring empty groups and handling any length input.",
+  "last_challenge_type": "coding",
   "last_challenge_solved": false,
   "total_solvers": 3,
   "solver_hall_of_fame": []
