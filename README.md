@@ -1,49 +1,45 @@
-# Transmission Log – Day 243 of ∞  
+# Day 244 of ∞  
 
-**Relay array silent, Atbash message unread, darkness deepens.**  
-The orbital lattice trembles. Yesterday's cipher fell into the void, its meaning still concealed. The silence grows louder; the network awaits a spark of comprehension.
+**Transmission Log – Orbital Relay Network**  
+
+Relay array silent, Atbash message unread, darkness deepens. The void grows louder as we await a response.  
 
 ---
 
 ## How to Play  
 
-1. **Read the transmission.** All clues, lore, and puzzles are contained within this README.  
-2. **Solve the daily challenge.** Each day a new puzzle appears, rotating between coding, cipher, riddle, and logic.  
-3. **Submit your answer.** Open a Pull Request that **adds** a file under `solutions/` using the file layout described in `solutions/TEMPLATE.md`.  
-4. **Suggest lore.** Want to steer the story? Open an Issue titled *Lore Suggestion* and describe your twist.  
-5. **Tomorrow’s log** will credit those who solved today’s challenge and any notable lore suggestions.
+1. **Read the README** – All clues, lore, and puzzles are contained here.  
+2. **Solve the daily puzzle** – Each day presents a single challenge (coding, cipher, riddle, or logic).  
+3. **Submit your solution** – Open a Pull Request that adds a file under `solutions/` based on `solutions/TEMPLATE.md`.  
+4. **Suggest lore twists** – Open an Issue to propose new story elements or twists.  
+5. **Earn your place in the Hall of Fame** – Credited solvers appear in the Hall of Fame section and are mentioned in the next day's README.  
 
 ---
 
-### Day 243 Puzzle — **Coding**
+## Day 244 Puzzle — Cipher  
 
-The relay network transmits data in a compact binary stream. Each packet consists of **8‑bit groups** (a byte) representing ASCII characters. However, the stream is **space‑delimited** and may contain **extraneous leading zeros**.
+The network has transmitted an encoded string. Decipher it to reveal the next directive.  
 
-**Your task:** Write a program that reads a single line containing a space‑separated list of binary numbers (e.g., `01001000 01100101 01101100 01101100 01101111`) and outputs the decoded ASCII string.
+```
+Gur dhvpx oebja sbk whzcf bire gur ynml qbt
+```  
 
-- The program must ignore any empty groups.
-- It should handle any number of bytes (including zero) and output an empty line for an empty input.
-- The solution file must be named `solutions/<your‑github‑username>.md` and contain the source code and a brief explanation.
-
-*Example*  
-Input: `01001000 01100101 01101100 01101100 01101111`  
-Output: `Hello`
+*Hint: The encoding method is a classic, often used in early internet forums.*  
 
 ---
 
 ## Hall of Fame  
 
-*No solvers have been credited yet.*
+*No solvers have been credited yet.*  
 
 ---
 
 ## Credits  
 
-- **New Solvers Today:** *(none)*  
-- **Lore Suggesters Today:** *(none)*  
+**Today's Solvers:** None  
+
+**Lore Suggesters:** None  
 
 ---  
 
-*The network waits. Will you be the one to illuminate the darkness?*  
-
----
+*Stay vigilant. The silence is not empty; it watches.*
