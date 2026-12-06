@@ -1,45 +1,39 @@
-# Day 244 of ∞  
+# Transmission Log – Day 245 of ∞  
 
-**Transmission Log – Orbital Relay Network**  
+**Relay array silent, Atbash message unread, darkness deepens as the network grows hostile.**  
 
-Relay array silent, Atbash message unread, darkness deepens. The void grows louder as we await a response.  
+The orbital network pulses faintly, its signals garbled and its intentions unclear. Each day we receive a fragment of the transmission; each fragment may be a clue, a warning, or a test.  
 
 ---
 
 ## How to Play  
 
-1. **Read the README** – All clues, lore, and puzzles are contained here.  
-2. **Solve the daily puzzle** – Each day presents a single challenge (coding, cipher, riddle, or logic).  
-3. **Submit your solution** – Open a Pull Request that adds a file under `solutions/` based on `solutions/TEMPLATE.md`.  
-4. **Suggest lore twists** – Open an Issue to propose new story elements or twists.  
-5. **Earn your place in the Hall of Fame** – Credited solvers appear in the Hall of Fame section and are mentioned in the next day's README.  
+1. **Read the transmission.** All the information you need to solve today’s puzzle is contained in this README.  
+2. **Submit a solution.** Fork the repository, add a file under `solutions/` based on `solutions/TEMPLATE.md`, and open a Pull Request.  
+3. **Suggest lore twists.** Have an idea for a new signal, a hidden relay, or a back‑story? Open an Issue and label it `lore`.  
+4. **Tomorrow’s log.** The next day’s README will credit today’s solvers and any lore suggestions by GitHub username.  
 
 ---
 
-## Day 244 Puzzle — Cipher  
+## Day 245 Puzzle — **Riddle**  
 
-The network has transmitted an encoded string. Decipher it to reveal the next directive.  
+*Born of the stars, I carry whispers across the void, yet I have no form, no weight, and I vanish the moment you try to grasp me. I am the lifeblood of the silent array. What am I?*  
 
-```
-Gur dhvpx oebja sbk whzcf bire gur ynml qbt
-```  
-
-*Hint: The encoding method is a classic, often used in early internet forums.*  
+Submit your answer in a new file under `solutions/` as described above.  
 
 ---
 
 ## Hall of Fame  
 
-*No solvers have been credited yet.*  
+*No solvers have been recorded yet.*  
 
 ---
 
 ## Credits  
 
-**Today's Solvers:** None  
-
-**Lore Suggesters:** None  
+- **Today's solvers:** *(none yet)*  
+- **Lore suggestions:** *(none yet)*  
 
 ---  
 
-*Stay vigilant. The silence is not empty; it watches.*
+*Stay vigilant. The silence is only the prelude.*

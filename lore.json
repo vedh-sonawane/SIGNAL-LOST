@@ -1,8 +1,8 @@
 {
-  "day": 245,
-  "story_summary": "Relay array silent, Atbash message unread, darkness deepens as the network grows hostile.",
-  "last_challenge": "Decode the ROT13‑encoded transmission to uncover the next directive from the orbital relay network.",
-  "last_challenge_type": "cipher",
+  "day": 246,
+  "story_summary": "The orbital relay array lies silent; an Atbash cipher went unread, and darkness deepens as the network grows hostile.",
+  "last_challenge": "A riddle describing an intangible carrier of data that the silent array relies upon.",
+  "last_challenge_type": "riddle",
   "last_challenge_solved": false,
   "total_solvers": 3,
   "solver_hall_of_fame": []
