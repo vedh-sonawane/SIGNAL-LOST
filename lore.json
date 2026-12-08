@@ -1,8 +1,8 @@
 {
-  "day": 247,
-  "story_summary": "The orbital relay array remains silent; an Atbash cipher was missed and the network grows hostile as yesterday's riddle went unsolved.",
-  "last_challenge": "Write a program that reads a binary string from STDIN and outputs its decimal equivalent to STDOUT.",
-  "last_challenge_type": "coding",
+  "day": 248,
+  "story_summary": "The relay array stays silent; a missed Atbash cipher and an unsolved riddle have made the network increasingly hostile.",
+  "last_challenge": "Decrypt the Caesar‑shifted message 'YMJ XNLSFQ NX BFPJ' using the shift indicated by the number of letters in the word 'relay'.",
+  "last_challenge_type": "cipher",
   "last_challenge_solved": false,
   "total_solvers": 3,
   "solver_hall_of_fame": []
