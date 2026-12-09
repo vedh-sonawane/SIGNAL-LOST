@@ -1,51 +1,48 @@
-# 📡 Day 247 of ∞  
+# Day 248 of ∞  
 
 **Transmission Log – Orbital Relay Array**  
-The silence deepens. Yesterday’s binary conversion attempt failed, and the hostile chatter of the network grows louder. Somewhere in the void, a cipher lies dormant, waiting for a mind brave enough to untangle it before the relays awaken fully.
+
+The silence deepens. The relay array, once a passive conduit, now thrums with a low, impatient pulse. Yesterday’s cipher fell into the void, unanswered, and the network’s patience thins. Something watches, waiting for a spark to either calm the static or unleash the full fury of the orbital chorus.  
 
 ---  
 
-## 📖 Story So Far  
-The orbital relay array remains silent; an Atbash cipher was missed and the network grows hostile as yesterday's riddle went unsolved.
+## 📜 Story So Far  
+
+- The relay array stays silent; a missed Atbash cipher and an unsolved riddle have made the network increasingly hostile.  
 
 ---  
 
-## 🕹️ How to Play  
+## How to Play  
 
-1. **Read the transmission.** All clues, puzzles, and lore are contained within this README.  
-2. **Solve the daily challenge.**  
-   - Submit your solution by opening a Pull Request that adds a file under `solutions/` using the template `solutions/TEMPLATE.md`.  
-   - Include your answer and a brief explanation in the file.  
-3. **Suggest new lore.** Open an Issue with a clear title and description to propose twists, back‑story, or new characters.  
-4. **Tomorrow’s transmission will credit today’s solvers and lore contributors by GitHub username.**  
+1. **Solve the daily challenge** – read the README, think, and submit your answer.  
+2. **Submit a solution** – open a Pull Request that adds a file under `solutions/` based on `solutions/TEMPLATE.md`.  
+3. **Suggest new lore** – open an Issue with your twist on the network’s awakening.  
+4. **Tomorrow’s transmission** will credit today’s solvers and lore contributors by GitHub username.  
 
 ---  
 
-## 🔐 Day 247 Puzzle — **Cipher**  
+## Day 248 Puzzle — **Riddle**  
 
-A fragment of encrypted traffic has been intercepted. The signal appears to be a simple Caesar shift, but the shift value is hidden within the network’s own terminology.
+> I am born of silence, yet I speak without a voice.  
+> I travel the void, bound by no rope nor wire.  
+> When I am broken, the sky trembles, and the relays awaken.  
+> What am I?  
 
-```
-YMJ XNLSFQ NX BFPJ
-```
-
-**Your task:** Decipher the message and reply with the plaintext.  
-
-*Hint: The shift is tied to the number of letters in a key word used by the relays.*
+*Submit your answer in a PR as described above.*  
 
 ---  
 
-## 🏆 Hall of Fame  
+## Hall of Fame  
 
 *No solvers yet.*  
 
 ---  
 
-## 📡 Credits  
+## Credits  
 
-**New Solvers Today:** *(none)*  
-**Lore Suggesters Today:** *(none)*  
+- **Solvers today:** *(none)*  
+- **Lore suggesters today:** *(none)*  
 
 ---  
 
----
+*The network waits. Will you be the one to give it a word?*

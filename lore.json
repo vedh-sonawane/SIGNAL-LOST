@@ -1,8 +1,8 @@
 {
-  "day": 248,
+  "day": 249,
   "story_summary": "The relay array stays silent; a missed Atbash cipher and an unsolved riddle have made the network increasingly hostile.",
-  "last_challenge": "Decrypt the Caesar‑shifted message 'YMJ XNLSFQ NX BFPJ' using the shift indicated by the number of letters in the word 'relay'.",
-  "last_challenge_type": "cipher",
+  "last_challenge": "Riddle: I am born of silence, yet I speak without a voice. I travel the void, bound by no rope nor wire. When I am broken, the sky trembles, and the relays awaken. What am I?",
+  "last_challenge_type": "riddle",
   "last_challenge_solved": false,
   "total_solvers": 3,
   "solver_hall_of_fame": []
