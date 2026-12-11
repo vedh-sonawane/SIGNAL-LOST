@@ -1,48 +1,51 @@
-# Day 248 of ∞  
+# Day 249 of ∞  
 
-**Transmission Log – Orbital Relay Array**  
-
-The silence deepens. The relay array, once a passive conduit, now thrums with a low, impatient pulse. Yesterday’s cipher fell into the void, unanswered, and the network’s patience thins. Something watches, waiting for a spark to either calm the static or unleash the full fury of the orbital chorus.  
-
----  
-
-## 📜 Story So Far  
-
-- The relay array stays silent; a missed Atbash cipher and an unsolved riddle have made the network increasingly hostile.  
+> **Transmission Log – Relay Array**  
+> The silence deepens. The network’s dormant cores pulse faintly, awaiting the spark that will break the void. Yesterday’s riddle fell unanswered; the relays grow restless.  
 
 ---  
 
 ## How to Play  
 
-1. **Solve the daily challenge** – read the README, think, and submit your answer.  
-2. **Submit a solution** – open a Pull Request that adds a file under `solutions/` based on `solutions/TEMPLATE.md`.  
-3. **Suggest new lore** – open an Issue with your twist on the network’s awakening.  
-4. **Tomorrow’s transmission** will credit today’s solvers and lore contributors by GitHub username.  
+1. **Read** the entire README – every line may hold a clue.  
+2. **Solve** today’s puzzle.  
+3. **Submit** your solution by opening a Pull Request that adds a file under `solutions/` based on `solutions/TEMPLATE.md`.  
+4. **Suggest** lore twists or new story beats by opening an Issue.  
+5. Tomorrow’s README will credit today’s solvers and any lore suggestions by GitHub username.  
 
 ---  
 
-## Day 248 Puzzle — **Riddle**  
+## Day 249 Puzzle — **coding**  
 
-> I am born of silence, yet I speak without a voice.  
-> I travel the void, bound by no rope nor wire.  
-> When I am broken, the sky trembles, and the relays awaken.  
-> What am I?  
+The relay array is meant to transmit a continuous sequence of identification numbers. A recent transmission glitch omitted one ID, causing a cascade of errors.  
 
-*Submit your answer in a PR as described above.*  
+**Your task:** Write a program (in any language) that receives the following hard‑coded array of relay IDs and prints the missing ID in the sequence.  
+
+```text
+[101, 102, 103, 105, 106]
+```  
+
+The program must:  
+
+* Read the array (you may embed it directly).  
+* Detect the single missing integer that would make the list a perfect consecutive sequence.  
+* Output that missing integer.  
+
+*Note:* The solution file you submit should contain your source code and a brief comment explaining how it works.  
 
 ---  
 
 ## Hall of Fame  
 
-*No solvers yet.*  
+*No solvers have been recorded yet.*  
 
 ---  
 
 ## Credits  
 
-- **Solvers today:** *(none)*  
-- **Lore suggesters today:** *(none)*  
+**New Solvers Today:** — none —  
+**Lore Suggestions Today:** — none —  
 
 ---  
 
-*The network waits. Will you be the one to give it a word?*
+*Stay vigilant. The next transmission may be the one that finally awakens the silent array.*

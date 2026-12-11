@@ -1,8 +1,8 @@
 {
-  "day": 249,
-  "story_summary": "The relay array stays silent; a missed Atbash cipher and an unsolved riddle have made the network increasingly hostile.",
-  "last_challenge": "Riddle: I am born of silence, yet I speak without a voice. I travel the void, bound by no rope nor wire. When I am broken, the sky trembles, and the relays awaken. What am I?",
-  "last_challenge_type": "riddle",
+  "day": 250,
+  "story_summary": "The relay network remains silent; yesterday's riddle was unsolved, increasing the tension as the array grows hostile.",
+  "last_challenge": "Write a program that reads the hard‑coded array [101, 102, 103, 105, 106] and outputs the missing integer that would complete the consecutive sequence.",
+  "last_challenge_type": "coding",
   "last_challenge_solved": false,
   "total_solvers": 3,
   "solver_hall_of_fame": []
