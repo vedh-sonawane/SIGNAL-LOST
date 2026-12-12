@@ -1,51 +1,47 @@
-# Day 249 of ∞  
+# 📡 Transmission Log – Day 250 of ∞  
 
-> **Transmission Log – Relay Array**  
-> The silence deepens. The network’s dormant cores pulse faintly, awaiting the spark that will break the void. Yesterday’s riddle fell unanswered; the relays grow restless.  
+**Status:** The orbital relay network remains silent. Yesterday’s coding riddle went unanswered, and the array’s latency is growing hostile. Something stirs in the void…
 
----  
+---
 
-## How to Play  
+## 📖 Story So Far  
+The relay array, once a dormant lattice of satellites, has begun emitting faint, irregular pulses. Our attempts to coax a response have only deepened the mystery. The missing integer from the sequence [101, 102, 103, 105, 106] still eludes us, and the silence is now a weight pressing against every transmission.
 
-1. **Read** the entire README – every line may hold a clue.  
-2. **Solve** today’s puzzle.  
-3. **Submit** your solution by opening a Pull Request that adds a file under `solutions/` based on `solutions/TEMPLATE.md`.  
-4. **Suggest** lore twists or new story beats by opening an Issue.  
-5. Tomorrow’s README will credit today’s solvers and any lore suggestions by GitHub username.  
+---
 
----  
+## 🏆 Hall of Fame  
 
-## Day 249 Puzzle — **coding**  
+*No solvers have been credited yet.*  
 
-The relay array is meant to transmit a continuous sequence of identification numbers. A recent transmission glitch omitted one ID, causing a cascade of errors.  
+*(Future entries will appear here as brave contributors break the code.)*
 
-**Your task:** Write a program (in any language) that receives the following hard‑coded array of relay IDs and prints the missing ID in the sequence.  
+---
 
-```text
-[101, 102, 103, 105, 106]
-```  
+## 🎲 How to Play  
 
-The program must:  
+1. **Read the transmission.** All clues and puzzles are contained within this README.  
+2. **Solve the daily puzzle.** Each day a new challenge appears (coding, cipher, riddle, or logic – rotating in that order).  
+3. **Submit your answer.** Open a Pull Request that **adds** a file under `solutions/` following the template in `solutions/TEMPLATE.md`.  
+4. **Earn a place in the Hall of Fame.** Correct solutions are credited by GitHub username in tomorrow’s README.  
+5. **Shape the lore.** Propose twists, back‑story, or new signal patterns by opening an Issue. The most compelling ideas are highlighted in future transmissions.
 
-* Read the array (you may embed it directly).  
-* Detect the single missing integer that would make the list a perfect consecutive sequence.  
-* Output that missing integer.  
+---
 
-*Note:* The solution file you submit should contain your source code and a brief comment explaining how it works.  
+## 🧩 Day 250 Puzzle — Cipher  
 
----  
+A garbled burst of data has been intercepted from the core of the network. Decode it to hear what the silence is trying to convey.
 
-## Hall of Fame  
+```
+KHOOR IRU WKH FRUH
+```
 
-*No solvers have been recorded yet.*  
+*The transmission is encrypted with a classic substitution method. Your task: recover the plaintext.*
 
----  
+---
 
-## Credits  
+## 📡 Credits  
 
-**New Solvers Today:** — none —  
-**Lore Suggestions Today:** — none —  
+- **Solvers today:** — none —  
+- **Lore suggestions today:** — none —  
 
----  
-
-*Stay vigilant. The next transmission may be the one that finally awakens the silent array.*
+*Stay vigilant. The next pulse may be the key to awakening the array—or to its final shutdown.*
