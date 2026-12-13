@@ -1,8 +1,8 @@
 {
-  "day": 251,
-  "story_summary": "The orbital relay network remains silent; yesterday’s coding riddle went unsolved, deepening the looming threat.",
-  "last_challenge": "Decode the Caesar‑shifted transmission hidden below to hear what the core of the network is trying to say.",
-  "last_challenge_type": "cipher",
+  "day": 252,
+  "story_summary": "The orbital relay network remains silent; yesterday’s cipher transmission was left undeciphered, deepening the looming threat.",
+  "last_challenge": "Write a program that reads the hard‑coded list [12, 7, 19, 8, 23, 4] and outputs the sum of the prime numbers contained within it.",
+  "last_challenge_type": "coding",
   "last_challenge_solved": false,
   "total_solvers": 3,
   "solver_hall_of_fame": []
