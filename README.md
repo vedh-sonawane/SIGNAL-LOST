@@ -1,51 +1,56 @@
-# 📡 Transmission Log – Day 251 of ∞  
+# 📡 Day 252 of ∞  
 
-**Status:** The orbital relay network remains silent. Yesterday’s encrypted transmission was left undeciphered, and the looming threat grows ever‑closer.  
+**Transmission Log – Relay Net**
 
----  
+> The orbital relay network remains silent; yesterday’s cipher transmission was left undeciphered, deepening the looming threat.  
+> The void grows colder, and the darkness between the satellites presses closer.
+
+---
+
+## Yesterday’s Challenge (Unsolved) – Coding
+**Task:** Write a program that reads the hard‑coded list `[12, 7, 19, 8, 23, 4]` and outputs the sum of the prime numbers contained within it.  
+
+No solution has been received. The silence of the relays grows louder.
+
+---
+
+## ### Day 252 Puzzle — Cipher  
+
+A fragment of a corrupted uplink has been recovered. The characters appear shifted, but the pattern is faint.
+
+```
+YMJ XNLSFQ BNQQ WJYZWS FY IFBS
+```
+
+**Your objective:** Decode the message.  
+
+*The answer may hold the key to the next transmission.*
+
+---
 
 ## How to Play  
 
-1. **Read the transmission.** All clues, story, and puzzles are contained in this README.  
-2. **Submit a solution.**  
-   * Fork the repository.  
-   * Add a file under `solutions/` using the template `solutions/TEMPLATE.md`.  
-   * Open a Pull Request describing how your file solves today’s puzzle.  
-3. **Suggest lore.** Open an Issue titled “Lore Suggestion – …”. Your ideas may shape future transmissions.  
-4. **Tomorrow’s log** will credit anyone who solved today’s challenge or contributed notable lore.  
+1. **Read** the README – every clue you need is here.  
+2. **Solve** the daily puzzle (today a cipher).  
+3. **Submit** your solution: open a Pull Request that adds a file under `solutions/` based on `solutions/TEMPLATE.md`.  
+4. **Suggest** lore twists or new story beats by opening an Issue.  
+5. **Tomorrow**, the README will credit today’s solvers and any lore contributors by GitHub username.
 
----  
-
-## Day 251 Puzzle — **coding**  
-
-The network has begun transmitting raw numeric data. Your task is to interpret the hidden meaning.
-
-> **Challenge:** Write a program (in any language) that processes the hard‑coded list of integers below and outputs the sum of all *prime* numbers in the list.  
-
-**Data:**  
-
-```
-[12, 7, 19, 8, 23, 4]
-```  
-
-Your program should output a single integer — the sum of the primes found in the list.  
-
-*Remember:* A prime number is greater than 1 and has no positive divisors other than 1 and itself.  
-
----  
+---
 
 ## Hall of Fame  
 
-*No solvers have been credited yet.*  
+*No entries yet.*  
 
----  
+*(Future contributors will be listed here.)*
+
+---
 
 ## Credits  
 
-**Solvers today:** — none —  
-
-**Lore suggestions today:** — none —  
+**Today's Solvers:** — none yet —  
+**Lore Suggesters:** — none yet —  
 
 ---  
 
-*Stay vigilant. The silence may be the prelude to something far more… active.*
+*Stay vigilant. The relays are listening.*
