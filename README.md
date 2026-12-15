@@ -1,56 +1,62 @@
-# 📡 Day 252 of ∞  
+# 🛰️ Transmission Log – Day 253 of ∞  
 
-**Transmission Log – Relay Net**
-
-> The orbital relay network remains silent; yesterday’s cipher transmission was left undeciphered, deepening the looming threat.  
-> The void grows colder, and the darkness between the satellites presses closer.
+**Status:** The relay network stays silent, the previous cipher remains unsolved, and tension rises as the void deepens.
 
 ---
 
-## Yesterday’s Challenge (Unsolved) – Coding
-**Task:** Write a program that reads the hard‑coded list `[12, 7, 19, 8, 23, 4]` and outputs the sum of the prime numbers contained within it.  
+## 📜 Yesterday's Transmission  
 
-No solution has been received. The silence of the relays grows louder.
-
----
-
-## ### Day 252 Puzzle — Cipher  
-
-A fragment of a corrupted uplink has been recovered. The characters appear shifted, but the pattern is faint.
+**Puzzle (cipher):** Decode the Caesar‑shifted message:  
 
 ```
 YMJ XNLSFQ BNQQ WJYZWS FY IFBS
+```  
+
+*Result:* Unsolved. The silence grows louder.
+
+---
+
+## ⚙️ Day 253 Puzzle — coding  
+
+**Challenge:**  
+Create a program (in any language) that reads the line containing the day counter:
+
+```
+Day 253 of ∞
 ```
 
-**Your objective:** Decode the message.  
+Your program must extract the numeric part (`253`), compute the sum of its digits, and output the resulting integer.
 
-*The answer may hold the key to the next transmission.*
+*Example:*  
+For the above line the correct output is `10`.
 
----
-
-## How to Play  
-
-1. **Read** the README – every clue you need is here.  
-2. **Solve** the daily puzzle (today a cipher).  
-3. **Submit** your solution: open a Pull Request that adds a file under `solutions/` based on `solutions/TEMPLATE.md`.  
-4. **Suggest** lore twists or new story beats by opening an Issue.  
-5. **Tomorrow**, the README will credit today’s solvers and any lore contributors by GitHub username.
+Submit your solution by opening a Pull Request that adds a file under `solutions/` based on `solutions/TEMPLATE.md`.
 
 ---
 
-## Hall of Fame  
+## 🕹️ How to Play  
 
-*No entries yet.*  
-
-*(Future contributors will be listed here.)*
+1. **Read the transmission.** Every day a new puzzle appears in the README.  
+2. **Solve the puzzle.** Write code, decode a cipher, answer a riddle, or work out a logic problem.  
+3. **Submit your answer.** Open a Pull Request that adds a file in the `solutions/` folder, following the format in `solutions/TEMPLATE.md`.  
+4. **Suggest lore.** Have an idea for the story? Open an Issue with your twist.  
+5. **Earn your place.** Tomorrow’s README will credit the solvers and lore suggesters by GitHub username.
 
 ---
 
-## Credits  
+## 🏆 Hall of Fame  
 
-**Today's Solvers:** — none yet —  
-**Lore Suggesters:** — none yet —  
+*No solvers have been recorded yet.*  
 
----  
+(When a solution is accepted, the contributor’s GitHub username will appear here.)
 
-*Stay vigilant. The relays are listening.*
+---
+
+## 📡 Today’s Activity  
+
+- **New solvers:** *None*  
+- **Lore suggestions:** *None*  
+
+The void waits. Will you be the one to break its silence?  
+
+---
