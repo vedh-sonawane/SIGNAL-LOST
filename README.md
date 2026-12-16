@@ -1,62 +1,52 @@
-# 🛰️ Transmission Log – Day 253 of ∞  
+# Transmission Log — Day 254 of ∞  
 
-**Status:** The relay network stays silent, the previous cipher remains unsolved, and tension rises as the void deepens.
+**Current Situation**  
+The orbital relay network remains eerily silent. Yesterday's attempt to extract meaning from the signal failed, and the void beyond grows louder with each unanswered pulse. Something watches, and the darkness seems to be closing in on the fringe of our receivers.
 
 ---
 
-## 📜 Yesterday's Transmission  
+## Hall of Fame  
 
-**Puzzle (cipher):** Decode the Caesar‑shifted message:  
+*No solvers have been recorded yet.*
+
+---
+
+## Recent Activity  
+
+- **New Solvers (Day 254):** *None*  
+- **Lore Suggestions (Day 254):** *None*
+
+---
+
+## How to Play  
+
+1. **Read the transmission.** All clues are contained within this README.  
+2. **Solve the daily puzzle.** Each day a new challenge appears (coding, cipher, riddle, or logic) in the **Day X Puzzle** section.  
+3. **Submit your solution.** Open a Pull Request that adds a file under `solutions/` using the template found in `solutions/TEMPLATE.md`.  
+4. **Propose lore twists.** Open an Issue to suggest new story elements or twists for the network.  
+5. **Tomorrow’s README** will credit the solvers and lore contributors of today.
+
+---
+
+## Day 254 Puzzle — Cipher  
+
+A fragment of a transmission has been intercepted. It appears to be encoded with a simple substitution method. Decode the message.
 
 ```
-YMJ XNLSFQ BNQQ WJYZWS FY IFBS
-```  
-
-*Result:* Unsolved. The silence grows louder.
-
----
-
-## ⚙️ Day 253 Puzzle — coding  
-
-**Challenge:**  
-Create a program (in any language) that reads the line containing the day counter:
-
-```
-Day 253 of ∞
+Ymj atni nx qnxyjsnsl
 ```
 
-Your program must extract the numeric part (`253`), compute the sum of its digits, and output the resulting integer.
+*Hint: The cipher is named after a Roman leader.*  
 
-*Example:*  
-For the above line the correct output is `10`.
-
-Submit your solution by opening a Pull Request that adds a file under `solutions/` based on `solutions/TEMPLATE.md`.
+Submit the plaintext as your answer.
 
 ---
 
-## 🕹️ How to Play  
+## Credits  
 
-1. **Read the transmission.** Every day a new puzzle appears in the README.  
-2. **Solve the puzzle.** Write code, decode a cipher, answer a riddle, or work out a logic problem.  
-3. **Submit your answer.** Open a Pull Request that adds a file in the `solutions/` folder, following the format in `solutions/TEMPLATE.md`.  
-4. **Suggest lore.** Have an idea for the story? Open an Issue with your twist.  
-5. **Earn your place.** Tomorrow’s README will credit the solvers and lore suggesters by GitHub username.
+- **Solvers:** *None yet*  
+- **Lore Suggesters:** *None yet*  
 
----
+---  
 
-## 🏆 Hall of Fame  
-
-*No solvers have been recorded yet.*  
-
-(When a solution is accepted, the contributor’s GitHub username will appear here.)
-
----
-
-## 📡 Today’s Activity  
-
-- **New solvers:** *None*  
-- **Lore suggestions:** *None*  
-
-The void waits. Will you be the one to break its silence?  
-
----
+*The network waits.*
