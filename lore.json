@@ -1,8 +1,8 @@
 {
-  "day": 256,
+  "day": 257,
   "story_summary": "The relay network stays silent, the previous cipher remains unsolved, and tension rises as the void deepens.",
-  "last_challenge": "Write a program that reads an integer N from stdin, computes the sum of its decimal digits, and outputs N multiplied by that sum. The input will be the current day number displayed in the transmission.",
-  "last_challenge_type": "coding",
+  "last_challenge": "Decrypt the transmission: XLI VIPEC EAE OIRW. Determine the plaintext message the relay network is attempting to convey.",
+  "last_challenge_type": "cipher",
   "last_challenge_solved": false,
   "total_solvers": 3,
   "solver_hall_of_fame": []
