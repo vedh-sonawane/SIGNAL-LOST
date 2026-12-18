@@ -1,62 +1,41 @@
-# Transmission Log – Day 256 of ∞  
+# Day 257 of ∞  
 
-**Status:** The relay network stays silent, the previous cipher remains unsolved, and tension rises as the void deepens.
+**Transmission Log – Received 2026‑12‑18**  
 
----
-
-## Yesterday’s Challenge (Day 255) – Coding  
-*Write a program that reads an integer N from stdin, computes the sum of its decimal digits, and outputs N multiplied by that sum. The input will be the current day number displayed in the transmission.*  
-
-**Result:** No solution was merged. The silence grows louder.
-
----
-
-### Day 256 Puzzle — Cipher  
-
-The void has whispered a new fragment. Decrypt the following transmission:
-
-```
-XLI VIPEC EAE OIRW
-```
-
-*What message does the relay network intend to convey?*  
-
-Submit your answer as a plain‑text file placed under `solutions/` using the template in `solutions/TEMPLATE.md`.  
+The void grows heavier. Our attempts to coax a reply from the silent relay network have only deepened the darkness. The last cipher remained uncracked, its meaning still lost among the stars. Yet the silence itself is a message, and the network seems to be waiting—for a key, for a spark, for a mind willing to listen.
 
 ---
 
 ## How to Play  
 
-1. **Read** the README each day – it contains the story, the puzzle, and any community updates.  
-2. **Solve** the puzzle using only the information provided here.  
-3. **Submit** your solution:  
-   - Fork the repository.  
-   - Add a new file under `solutions/` (e.g., `solutions/solution_day256.md`) following the format in `solutions/TEMPLATE.md`.  
-   - Open a Pull Request describing your answer.  
-4. **Suggest Lore:** If you have ideas for twists or background, open an Issue with the label `lore`.  
-5. **Tomorrow’s README** will credit anyone whose solution or lore suggestion is accepted.
-
----
-
-## Community Rules  
-
-- **Coding challenges** must be solved with any language; the output must match exactly.  
-- **Cipher puzzles** require the exact plaintext answer, case‑insensitive.  
-- **Riddles & Logic puzzles** require the precise answer phrase.  
-- Solutions that do not follow the template will be closed without comment.  
-- Be respectful; the network watches.
+1. **Read the README** – All clues, lore, and puzzles are contained here.  
+2. **Solve the Daily Puzzle** – Each day presents a single challenge (coding, cipher, riddle, or logic).  
+3. **Submit Your Answer** – Open a Pull Request that adds a file under `solutions/` using the template at `solutions/TEMPLATE.md`.  
+4. **Suggest New Lore** – Have an idea for the network’s origin or purpose? Open an Issue with your proposal.  
+5. **Tomorrow’s Update** – The next README will credit today’s solvers and any lore suggestions.
 
 ---
 
 ## Hall of Fame  
 
-*(No entries yet. Be the first to break the silence.)*  
+*No solvers have been recorded yet.*  
+
+*(Future entries will appear here as contributors break the silence.)*
 
 ---
 
-## Credits  
+## Day 257 Puzzle — **Riddle**  
 
-**New Solvers Today:** — none —  
-**Lore Suggesters Today:** — none —  
+> *I have no voice, yet I echo across the heavens.*  
+> *I have no eyes, yet I watch the worlds below.*  
+> *Born of metal, I wander the void, bound to a silent chorus.*  
+> *When I fall quiet, the darkness listens.*  
+> *What am I?*  
 
-Stay vigilant. The next transmission may be your only chance.
+Submit your answer as described in **How to Play**.
+
+---
+
+*The network awaits.*  
+
+---

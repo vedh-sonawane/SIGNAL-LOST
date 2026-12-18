@@ -1,8 +1,8 @@
 {
-  "day": 257,
+  "day": 258,
   "story_summary": "The relay network stays silent, the previous cipher remains unsolved, and tension rises as the void deepens.",
-  "last_challenge": "Decrypt the transmission: XLI VIPEC EAE OIRW. Determine the plaintext message the relay network is attempting to convey.",
-  "last_challenge_type": "cipher",
+  "last_challenge": "A riddle describing an object that has no voice yet echoes, no eyes yet watches, made of metal, wandering the void as part of a silent chorus; when it falls quiet, darkness listens.",
+  "last_challenge_type": "riddle",
   "last_challenge_solved": false,
   "total_solvers": 3,
   "solver_hall_of_fame": []
