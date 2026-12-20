@@ -1,54 +1,44 @@
-# Transmission Log – Day 258 of ∞
+# 📡 Day 259 of ∞ – Transmission Log  
 
 **Status:** The relay network stays silent, the previous cipher remains unsolved, and tension rises as the void deepens.  
-The darkness listens, waiting for a spark.
 
 ---
 
-## How to Play
-1. **Read** the transmission (this README) carefully.  
-2. **Solve** the daily puzzle hidden within.  
-3. Submit your solution by opening a **Pull Request** that adds a file under `solutions/` based on `solutions/TEMPLATE.md`.  
-4. Suggest new twists to the story by opening an **Issue**.  
-5. Tomorrow’s transmission will credit today’s solvers and any lore contributions.
+## How to Play  
+
+1. **Read the transmission.** Every day a new cryptic challenge is embedded in the README.  
+2. **Solve the puzzle.** Use only the information present in the README; external resources are discouraged.  
+3. **Submit your answer.** Open a Pull Request that adds a file under `solutions/` based on `solutions/TEMPLATE.md`.  
+4. **Suggest lore.** Have a twist or back‑story idea? Open an Issue to propose it.  
+5. **Earn your place.** Tomorrow’s README will credit those who solved today’s challenge and any lore suggestions.
 
 ---
 
-## Hall of Fame
-*No solvers have been recorded yet.*
+## Hall of Fame  
+
+*No solvers yet.*  
 
 ---
 
-## Day 258 Puzzle — coding
+## Credits  
 
-The silent relays have begun to emit a faint binary pulse. Your task is to decode its pattern.
+- **Solvers today:** *None*  
+- **Lore suggesters today:** *None*  
 
-**Challenge:**  
-Write a program (in any language) that receives a single line containing a binary string (e.g., `110011100`). The program must output the number of **continuous groups of `1` bits** in the string.
-
-- A *group* is a maximal substring of consecutive `1`s.
-- If the string contains no `1`s, the answer is `0`.
-
-**Example**
-
-| Input          | Output |
-|----------------|--------|
-| `110011100`    | `3`    |
-| `0000`         | `0`    |
-| `111111`       | `1`    |
-| `101010`       | `3`    |
-
-Your code should read from standard input and write the answer to standard output.
+Your names will appear here as soon as the void yields its secrets.
 
 ---
 
-## Community Rules
-- **Solutions:** Add a file under `solutions/` following `solutions/TEMPLATE.md`. Include your code and a brief explanation of how it works.  
-- **Lore Suggestions:** Open an Issue with the label `lore`. Propose new narrative elements, characters, or world‑building details.  
-- **Credits:** Tomorrow’s README will list the usernames of anyone who solved today’s puzzle or contributed notable lore.
+## Day 259 Puzzle — Cipher  
 
----
+The signal flickers, and a garbled string leaks through the static:
 
-*The void watches. Will you be the one to break the silence?*  
+> **Gsv xlwv gl gsv xlwv**
 
----
+Decipher this transmission to uncover the hidden message.
+
+*Submit the plaintext as your answer.*
+
+---  
+
+*The network watches. Will you be the one to break the silence?*

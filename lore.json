@@ -1,8 +1,8 @@
 {
-  "day": 259,
+  "day": 260,
   "story_summary": "The relay network stays silent, the previous cipher remains unsolved, and tension rises as the void deepens.",
-  "last_challenge": "Write a program that reads a binary string from standard input and outputs the number of continuous groups of '1' bits.",
-  "last_challenge_type": "coding",
+  "last_challenge": "Decode the Atbash cipher hidden in the transmission to reveal the hidden message.",
+  "last_challenge_type": "cipher",
   "last_challenge_solved": false,
   "total_solvers": 3,
   "solver_hall_of_fame": []
