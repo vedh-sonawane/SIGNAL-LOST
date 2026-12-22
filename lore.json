@@ -1,8 +1,8 @@
 {
-  "day": 261,
+  "day": 262,
   "story_summary": "The relay network stays silent, the previous cipher remains unsolved, and tension rises as the void deepens.",
-  "last_challenge": "Write a program or function that takes a binary string (e.g., \"1011\") and returns its decimal integer value (e.g., 11). The solution must be submitted as a file under the solutions/ directory following the TEMPLATE.md format.",
-  "last_challenge_type": "coding",
+  "last_challenge": "Decode the provided ROT13‑encoded sentence to reveal a classic pangram.",
+  "last_challenge_type": "cipher",
   "last_challenge_solved": false,
   "total_solvers": 3,
   "solver_hall_of_fame": []

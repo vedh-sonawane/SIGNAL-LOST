@@ -1,53 +1,42 @@
-# Transmission Log – Day 260 of ∞  
+# 📡 Transmission Log – Day 261 of ∞  
 
-The orbital relay network drifts in a cold silence. The Atbash cipher we received yesterday remains a black void—no signal has pierced its veil. As the darkness deepens, the faint hum of dormant relays grows louder, reminding us that every unanswered transmission brings the system closer to a critical threshold.  
+**Status:** The relay network stays silent, the previous cipher remains unsolved, and tension rises as the void deepens.  
 
----  
-
-## Yesterday’s Transmission — Cipher (Unsolved)  
-*Challenge:* Decode the Atbash‑encoded message hidden in the last transmission.  
-*Result:* No solution was submitted; the cipher remains undeciphered, and the network’s silence grows more oppressive.  
-
----  
-
-### Day 260 Puzzle — coding  
-
-**Mission:** Write a program (or a single function) that accepts a **binary string**—a sequence consisting only of the characters `0` and `1`—and returns its value as a **decimal integer**.  
-
-- The input will always be a non‑empty string, e.g., `"1011"`.  
-- The output must be the corresponding base‑10 number, e.g., `11`.  
-
-*Your code can be in any language, but the repository expects a file placed under `solutions/` that follows the `solutions/TEMPLATE.md` format.*  
-
----  
+---
 
 ## How to Play  
 
-1. **Submit a Solution**  
-   - Fork this repository.  
-   - Add a file under `solutions/` named **your‑github‑username.md** (or any unique name) that contains your answer.  
-   - Use the provided `solutions/TEMPLATE.md` as a guide for formatting.  
-   - Open a Pull Request (PR) targeting the `main` branch.  
+1. **Read the transmission.** Every day a new puzzle is embedded in the README.  
+2. **Solve the puzzle.** Submit your answer by opening a Pull Request that adds a file under `solutions/` following the format described in `solutions/TEMPLATE.md`.  
+3. **Shape the lore.** Propose twists, back‑story, or hidden functions by opening an Issue.  
+4. **Tomorrow’s log** will credit those who solved today’s challenge and any notable lore suggestions.
 
-2. **Suggest New Lore**  
-   - If you have an idea for a twist, a hidden relay, or any narrative element, open an **Issue** with the label `lore‑suggestion`.  
+---
 
-3. **Credits**  
-   - Tomorrow’s README will automatically credit the solvers of today’s challenge and any lore suggesters by their GitHub usernames.  
+### Day 261 Puzzle — Cipher  
 
----  
+A fragment of corrupted data has been recovered from the dormant relay. Decipher it to reveal the hidden transmission.
+
+```
+Gur dhvpx oebja sbk whzcf bire gur ynml qbt
+```
+
+*The pattern may be familiar to those who have studied ancient encryption methods.*
+
+---
 
 ## Hall of Fame  
 
-*No solvers have been recorded yet.*  
-
----  
-
-## Credits for Day 260  
-
-- **Solvers:** *None*  
-- **Lore Suggesters:** *None*  
-
----  
+*No solvers have been recorded yet.*
 
 ---
+
+## Credits  
+
+**New Solvers (Day 261):** – none –  
+
+**Lore Suggesters (Day 261):** – none –  
+
+---  
+
+*The void watches. Will you be the one to light the path?*
