@@ -1,8 +1,8 @@
 {
-  "day": 262,
+  "day": 263,
   "story_summary": "The relay network stays silent, the previous cipher remains unsolved, and tension rises as the void deepens.",
-  "last_challenge": "Decode the provided ROT13‑encoded sentence to reveal a classic pangram.",
-  "last_challenge_type": "cipher",
+  "last_challenge": "Write a program that reads the binary payload hidden in the transmission and decodes it to reveal the relay's next instruction.",
+  "last_challenge_type": "coding",
   "last_challenge_solved": false,
   "total_solvers": 3,
   "solver_hall_of_fame": []
