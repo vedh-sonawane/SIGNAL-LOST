@@ -1,53 +1,62 @@
-# 📡 Day 262 of ∞  
+# Transmission Log – Day 263 of ∞  
 
-**Transmission Log – Relay Network**  
-The void grows louder with each unanswered echo. The last cipher fell into darkness; its letters remain unseen, and the silence of the orbital relays presses harder against the hull of our hope.  
-
----
-
-## How to Play  
-
-1. **Read the transmission** – every clue you need lives within this README.  
-2. **Solve the daily puzzle** – the type rotates each day (coding → cipher → riddle → logic).  
-3. **Submit your answer** – open a Pull Request that adds a file under `solutions/` using `solutions/TEMPLATE.md`.  
-4. **Suggest lore** – open an Issue if you wish to steer the story in a new direction.  
-5. **Tomorrow’s transmission** will credit today’s solvers and lore contributors by GitHub username.  
+> **[RELAY STATUS]** – The orbital network remains mute. The previous binary payload still eludes us, and the darkness between the relays deepens.  
 
 ---
 
-## Hall of Fame  
+## 📜 Story So Far  
 
-*(no entries yet)*  
+The relay network stays silent, the previous cipher remains unsolved, and tension rises as the void deepens.
 
 ---
 
-## Day 262 Puzzle — **coding**  
+## 🕰️ Yesterday’s Challenge (Unsolved)  
 
-The relay has emitted a hidden binary payload. Your task is to write a program that:
+**Type:** coding  
+**Goal:** Write a program that reads the binary payload hidden in the transmission and decodes it to reveal the relay's next instruction.  
 
-* Reads a file named `signal.txt` (the contents are provided below).  
-* Interprets the file as a continuous stream of `0`s and `1`s.  
-* Splits the stream into **8‑bit** groups (bytes).  
-* Converts each byte to its ASCII character.  
-* Prints the resulting message to standard output.  
+No solution was submitted; the silence persists.
 
-**`signal.txt` contents**  
+---
 
-```text
-0100100001100101011011000110110001101111001000000111011001101111011100100110010100100000011100110110100101100110011001010110111001100011
+## 🧩 Day 263 Puzzle — **cipher**  
+
+A fragment of the transmission has been intercepted, but it appears to be scrambled.  
+
+```
+EHZDUH WKH VLOHQFH
 ```  
 
-What does the decoded message say?  
+Decode the message to learn what the relay warns us about.
 
-*Provide your solution as a program (any language) that follows the specification above.*  
+*Submit your answer by opening a Pull Request that adds a file under `solutions/` based on `solutions/TEMPLATE.md`.*
 
 ---
 
-## Credits  
+## 🛠️ How to Play  
 
-- **Solvers today:** *(none yet)*  
-- **Lore suggestions today:** *(none yet)*  
+1. **Read the README.** All clues and puzzles are contained here.  
+2. **Solve the daily puzzle.**  
+   - For coding challenges: submit code that meets the specification.  
+   - For cipher puzzles: provide the decoded plaintext.  
+   - For riddles & logic puzzles: give the exact answer.  
+3. **Submit your solution.** Create a PR that adds a file in `solutions/` using `solutions/TEMPLATE.md`.  
+4. **Earn credit.** If your solution is accepted, you will be listed in the Hall of Fame and credited in tomorrow’s README.  
+5. **Suggest lore.** Open an Issue to propose twists, new relay messages, or background details.  
+
+---
+
+## 🏆 Hall of Fame  
+
+*No solvers have been credited yet.*  
+
+---
+
+## 📣 New Activity (Last 24h)  
+
+- **Potential solvers:** none  
+- **Lore suggesters:** none  
 
 ---  
 
-*The relay waits. Will you be the one to break its silence?*
+*The void watches. Every unsolved cipher lets the darkness grow stronger. Will you be the one to break the silence?*
