@@ -1,8 +1,8 @@
 {
-  "day": 265,
+  "day": 266,
   "story_summary": "The relay network stays silent, the previous cipher remains unsolved, and tension rises as the void deepens.",
-  "last_challenge": "Create a program that reads a single line containing a five‑character relay identifier and outputs the next identifier by shifting each alphabetic character forward by one (wrapping Z→A), leaving digits and symbols unchanged.",
-  "last_challenge_type": "coding",
+  "last_challenge": "Decode the ROT13 transmission to reveal a hidden command.",
+  "last_challenge_type": "cipher",
   "last_challenge_solved": false,
   "total_solvers": 3,
   "solver_hall_of_fame": []

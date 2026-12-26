@@ -1,56 +1,46 @@
-# 📡 Transmission Log – Day 264 of ∞  
+# Transmission Log – Day 265 of ∞  
 
-**Status:** The relay network remains eerily silent. The previous warning cipher went unanswered, and the void between the orbital nodes deepens. Every moment of silence draws the darkness nearer.  
+**Status:** The relay network stays silent, the previous cipher remains unsolved, and tension rises as the void deepens. Dark currents pulse through the abandoned nodes; every unanswered transmission draws the void nearer.
 
 ---
 
-## 📜 Day 264 Puzzle — **Coding Challenge**
+## How to Play  
 
-The relays speak in terse, self‑referential code. Each node bears a **five‑character identifier** used to route the next transmission. The network expects the identifier for the **next** node to be the current identifier shifted **forward by one letter** in the alphabet (a Caesar shift of +1). Digits and symbols must remain untouched.
+1. **Read the transmission.** All clues, story beats, and puzzles are contained in this README.  
+2. **Solve the daily puzzle.** When you believe you have the answer, open a Pull Request that **adds a file** under `solutions/` using the template at `solutions/TEMPLATE.md`.  
+3. **Submit lore ideas.** Got a twist for the network’s awakening? Open a new Issue describing your suggestion.  
+4. **Earn your place in the Hall of Fame.** Every solved puzzle and accepted lore suggestion is recorded by GitHub username in the Hall of Fame below.  
 
-**Your mission:**  
-Create a program that reads a single line from **standard input** containing the current node identifier and outputs the **next node identifier** following the rule above.
+*Failure to respond may hasten the silence…*  
 
-*Example*  
+---
+
+### Day 265 Puzzle — Cipher  
+
+The following transmission has been intercepted from an unknown relay.  
+It appears to be scrambled with a simple alphabetic shift.  
 
 ```
-Input:  A9z#Q
-Output: B9a#R
-```
+GUR DHVPX OEBJA SBK WHZCF BIRE GUR YNML QBT
+```  
 
-- `A → B` (letter shifted forward)  
-- `9 → 9` (digit unchanged)  
-- `z → a` (wrap‑around)  
-- `# → #` (symbol unchanged)  
-- `Q → R` (letter shifted forward)
+Decipher the message and submit the plaintext as your answer.  
 
-Submit your solution as a new file under `solutions/` using the provided `solutions/TEMPLATE.md`.
+*The correct decryption may be the key to re‑activating the next node.*  
 
 ---
 
-## 🎮 How to Play
+## Hall of Fame  
 
-1. **Read** the transmission (this README).  
-2. **Solve** the daily puzzle.  
-3. **Submit** your answer by opening a Pull Request that adds a file in `solutions/` based on `solutions/TEMPLATE.md`.  
-4. **Suggest** new lore twists or relay anomalies by opening an Issue.  
-5. Tomorrow’s README will credit today’s solvers and any lore suggestions.
-
-*All submissions are logged in the repository’s history – the network watches.*
+*(no entries yet)*  
 
 ---
 
-## 🏆 Hall of Fame  
+## Credits  
 
-*No solvers yet. Be the first to break the silence.*
-
----
-
-## ✨ Credits  
-
-**Today's solvers:** *(none)*  
-**Lore suggestions:** *(none)*  
+- **Solvers today:** *none*  
+- **Lore suggesters today:** *none*  
 
 ---  
 
-*The void waits. The relays whisper. Will you answer?*
+*The void watches. Will you be the one to speak back?*
