@@ -1,46 +1,49 @@
-# Transmission Log – Day 265 of ∞  
+# Transmission Log – Day 266 of ∞  
 
-**Status:** The relay network stays silent, the previous cipher remains unsolved, and tension rises as the void deepens. Dark currents pulse through the abandoned nodes; every unanswered transmission draws the void nearer.
+**Status:** The orbital relay network has gone mute. The void between the nodes deepens, and the unsolved ROT13 transmission still echoes in the darkness. Every unanswered pulse draws the silence closer.
+
+---
+
+## Yesterday’s Challenge — Cipher (Unsolved)  
+*Decode the ROT13 transmission to reveal a hidden command.*  
+No solution was submitted. The silence grows louder.
+
+---
+
+## Today’s Challenge — Coding  
+
+**Objective:**  
+Create a program (in any language) that implements the function `nextDay(current)`.
+
+- `current` is an integer representing the current day in the relay cycle, ranging from **1** to **365**.  
+- The function must return the integer of the **next day** in the cycle.  
+- After day **365**, the cycle wraps back to day **1**.
+
+*The solution should be submitted as a new file under `solutions/` following the template in `solutions/TEMPLATE.md`.*
 
 ---
 
 ## How to Play  
 
-1. **Read the transmission.** All clues, story beats, and puzzles are contained in this README.  
-2. **Solve the daily puzzle.** When you believe you have the answer, open a Pull Request that **adds a file** under `solutions/` using the template at `solutions/TEMPLATE.md`.  
-3. **Submit lore ideas.** Got a twist for the network’s awakening? Open a new Issue describing your suggestion.  
-4. **Earn your place in the Hall of Fame.** Every solved puzzle and accepted lore suggestion is recorded by GitHub username in the Hall of Fame below.  
-
-*Failure to respond may hasten the silence…*  
-
----
-
-### Day 265 Puzzle — Cipher  
-
-The following transmission has been intercepted from an unknown relay.  
-It appears to be scrambled with a simple alphabetic shift.  
-
-```
-GUR DHVPX OEBJA SBK WHZCF BIRE GUR YNML QBT
-```  
-
-Decipher the message and submit the plaintext as your answer.  
-
-*The correct decryption may be the key to re‑activating the next node.*  
+1. **Read** the transmission (this README).  
+2. **Solve** the daily puzzle.  
+3. **Submit** your answer by opening a Pull Request that adds a file in `solutions/` based on `solutions/TEMPLATE.md`.  
+4. **Suggest** lore twists by opening an Issue.  
+5. **Tomorrow’s README** will credit today’s solvers and any lore suggestions.
 
 ---
 
 ## Hall of Fame  
 
-*(no entries yet)*  
+*No solvers have been recorded yet.*
 
 ---
 
 ## Credits  
 
-- **Solvers today:** *none*  
+- **New solvers today:** *none*  
 - **Lore suggesters today:** *none*  
 
----  
+Your signal may be the one that breaks the silence.  
 
-*The void watches. Will you be the one to speak back?*
+---
