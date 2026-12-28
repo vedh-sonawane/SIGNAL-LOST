@@ -1,49 +1,47 @@
-# Transmission Log – Day 266 of ∞  
+# 📡 Transmission Log – Day 267 of ∞  
 
-**Status:** The orbital relay network has gone mute. The void between the nodes deepens, and the unsolved ROT13 transmission still echoes in the darkness. Every unanswered pulse draws the silence closer.
-
----
-
-## Yesterday’s Challenge — Cipher (Unsolved)  
-*Decode the ROT13 transmission to reveal a hidden command.*  
-No solution was submitted. The silence grows louder.
+**Relay Network Status:** The silent void deepens. The last encoded message remains unread, and the darkness between the orbital relays grows ever more oppressive.  
 
 ---
 
-## Today’s Challenge — Coding  
-
-**Objective:**  
-Create a program (in any language) that implements the function `nextDay(current)`.
-
-- `current` is an integer representing the current day in the relay cycle, ranging from **1** to **365**.  
-- The function must return the integer of the **next day** in the cycle.  
-- After day **365**, the cycle wraps back to day **1**.
-
-*The solution should be submitted as a new file under `solutions/` following the template in `solutions/TEMPLATE.md`.*
+## 📖 Story Recap  
+The relay network stays silent, the previous cipher remains unsolved, and tension rises as the void deepens.
 
 ---
 
-## How to Play  
+## 🧩 Day 267 Puzzle — **Cipher**
 
-1. **Read** the transmission (this README).  
-2. **Solve** the daily puzzle.  
-3. **Submit** your answer by opening a Pull Request that adds a file in `solutions/` based on `solutions/TEMPLATE.md`.  
-4. **Suggest** lore twists by opening an Issue.  
-5. **Tomorrow’s README** will credit today’s solvers and any lore suggestions.
+A fragment of a transmission has been intercepted. Its meaning is obscured by an unknown shift. Decipher it to learn what the relays are trying to convey.
 
----
+```
+Uifsf jt b tfdsfu dpef
+```
 
-## Hall of Fame  
-
-*No solvers have been recorded yet.*
+*Decrypt the above line and submit the plaintext.*
 
 ---
 
-## Credits  
+## 🛠️ How to Play  
 
-- **New solvers today:** *none*  
-- **Lore suggesters today:** *none*  
-
-Your signal may be the one that breaks the silence.  
+1. **Submit Solutions** – Fork this repository, add a file under `solutions/` following the `solutions/TEMPLATE.md` format, and open a Pull Request.  
+2. **Suggest Lore** – Have a twist or idea for the relay network? Open an Issue with the tag `lore`.  
+3. **Credits** – Tomorrow’s README will list the usernames of those who solved today’s puzzle and any notable lore suggestions.  
 
 ---
+
+## 🏆 Hall of Fame  
+
+*No solvers yet.*  
+
+---
+
+## 👥 Today’s Contributions  
+
+- **Solvers:** *none*  
+- **Lore Suggesters:** *none*  
+
+Stay vigilant. The next transmission may hold the key to breaking the silence.  
+
+---  
+
+*Keep your eyes on the stars and your mind sharp. The network awaits.*

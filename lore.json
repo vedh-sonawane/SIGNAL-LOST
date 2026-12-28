@@ -1,8 +1,8 @@
 {
-  "day": 267,
+  "day": 268,
   "story_summary": "The relay network stays silent, the previous cipher remains unsolved, and tension rises as the void deepens.",
-  "last_challenge": "Write a function nextDay(current) that takes an integer 1‑365 and returns the next day in the relay cycle, wrapping from 365 back to 1.",
-  "last_challenge_type": "coding",
+  "last_challenge": "Decrypt the Caesar‑shifted transmission \"Uifsf jt b tfdsfu dpef\" and submit the plaintext.",
+  "last_challenge_type": "cipher",
   "last_challenge_solved": false,
   "total_solvers": 3,
   "solver_hall_of_fame": []
