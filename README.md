@@ -1,47 +1,48 @@
-# 📡 Transmission Log – Day 267 of ∞  
+# Day 268 of ∞  
 
-**Relay Network Status:** The silent void deepens. The last encoded message remains unread, and the darkness between the orbital relays grows ever more oppressive.  
-
----
-
-## 📖 Story Recap  
-The relay network stays silent, the previous cipher remains unsolved, and tension rises as the void deepens.
+**Transmission Log – Relay Network**  
+The silent void between the orbital relays grows heavier. Yesterday’s encrypted whisper “Uifsf jt b tfdsfu dpef” remains locked in its own echo, and the darkness presses ever closer. Every unanswered pulse feeds the hunger of the dormant lattice.  
 
 ---
 
-## 🧩 Day 267 Puzzle — **Cipher**
+## How to Play  
 
-A fragment of a transmission has been intercepted. Its meaning is obscured by an unknown shift. Decipher it to learn what the relays are trying to convey.
-
-```
-Uifsf jt b tfdsfu dpef
-```
-
-*Decrypt the above line and submit the plaintext.*
+1. **Read the transmission** – All clues, lore, and puzzles are contained in this README.  
+2. **Solve the daily challenge** – Each day a new puzzle appears, rotating between coding, cipher, riddle, and logic.  
+3. **Submit your solution** – Open a Pull Request that adds a file under `solutions/` using the template found at `solutions/TEMPLATE.md`.  
+4. **Suggest lore twists** – Open an Issue to propose new story elements, signal anomalies, or hidden histories.  
+5. **Tomorrow’s transmission** – Will credit today’s solvers and any lore suggestions that shaped the narrative.  
 
 ---
 
-## 🛠️ How to Play  
+### Day 268 Puzzle — coding  
 
-1. **Submit Solutions** – Fork this repository, add a file under `solutions/` following the `solutions/TEMPLATE.md` format, and open a Pull Request.  
-2. **Suggest Lore** – Have a twist or idea for the relay network? Open an Issue with the tag `lore`.  
-3. **Credits** – Tomorrow’s README will list the usernames of those who solved today’s puzzle and any notable lore suggestions.  
+The relays demand a signal that can translate any future whisper automatically. Write a program (in any language) that:
+
+* Reads a single line of text from standard input.  
+* Shifts **every alphabetic character forward by one position** in the alphabet, wrapping `Z → A` and `z → a`.  
+* Preserves the original case of each letter.  
+* Leaves all non‑alphabetic characters (spaces, punctuation, digits) unchanged.  
+* Prints the transformed line to standard output.  
+
+*Example:*  
+Input: `Hello, World!`  
+Output: `Ifmmp, Xpsme!`  
+
+Submit your solution file as `solutions/<your‑github‑username>.md` following the provided template.  
 
 ---
 
-## 🏆 Hall of Fame  
+## Hall of Fame  
 
-*No solvers yet.*  
+*No solvers have been recorded yet.*  
 
 ---
 
-## 👥 Today’s Contributions  
+## Credits  
 
-- **Solvers:** *none*  
-- **Lore Suggesters:** *none*  
-
-Stay vigilant. The next transmission may hold the key to breaking the silence.  
+*No new solvers or lore suggesters in the last 24 hours.*  
 
 ---  
 
-*Keep your eyes on the stars and your mind sharp. The network awaits.*
+*The network waits. Will your code be the key to awaken it, or will silence swallow another day?*

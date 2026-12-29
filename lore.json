@@ -1,8 +1,8 @@
 {
-  "day": 268,
+  "day": 269,
   "story_summary": "The relay network stays silent, the previous cipher remains unsolved, and tension rises as the void deepens.",
-  "last_challenge": "Decrypt the Caesar‑shifted transmission \"Uifsf jt b tfdsfu dpef\" and submit the plaintext.",
-  "last_challenge_type": "cipher",
+  "last_challenge": "Write a program that reads a line of text, shifts each alphabetic character forward by one (wrapping Z→A and z→a), preserves case, leaves other characters unchanged, and outputs the result.",
+  "last_challenge_type": "coding",
   "last_challenge_solved": false,
   "total_solvers": 3,
   "solver_hall_of_fame": []
