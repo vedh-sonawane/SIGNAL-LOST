@@ -1,48 +1,42 @@
-# Day 268 of ∞  
+# 📡 Day 269 of ∞  
 
-**Transmission Log – Relay Network**  
-The silent void between the orbital relays grows heavier. Yesterday’s encrypted whisper “Uifsf jt b tfdsfu dpef” remains locked in its own echo, and the darkness presses ever closer. Every unanswered pulse feeds the hunger of the dormant lattice.  
+> **Transmission Log** – The relay network remains eerily silent. The void presses closer, its darkness deepening with each unanswered pulse.
 
 ---
 
 ## How to Play  
 
-1. **Read the transmission** – All clues, lore, and puzzles are contained in this README.  
-2. **Solve the daily challenge** – Each day a new puzzle appears, rotating between coding, cipher, riddle, and logic.  
-3. **Submit your solution** – Open a Pull Request that adds a file under `solutions/` using the template found at `solutions/TEMPLATE.md`.  
-4. **Suggest lore twists** – Open an Issue to propose new story elements, signal anomalies, or hidden histories.  
-5. **Tomorrow’s transmission** – Will credit today’s solvers and any lore suggestions that shaped the narrative.  
-
----
-
-### Day 268 Puzzle — coding  
-
-The relays demand a signal that can translate any future whisper automatically. Write a program (in any language) that:
-
-* Reads a single line of text from standard input.  
-* Shifts **every alphabetic character forward by one position** in the alphabet, wrapping `Z → A` and `z → a`.  
-* Preserves the original case of each letter.  
-* Leaves all non‑alphabetic characters (spaces, punctuation, digits) unchanged.  
-* Prints the transformed line to standard output.  
-
-*Example:*  
-Input: `Hello, World!`  
-Output: `Ifmmp, Xpsme!`  
-
-Submit your solution file as `solutions/<your‑github‑username>.md` following the provided template.  
+1. **Solve the daily puzzle** – read the README, decode the clues, and write your answer.  
+2. **Submit your solution** – open a Pull Request that adds a file under `solutions/` using the template in `solutions/TEMPLATE.md`.  
+3. **Suggest lore twists** – open an Issue to propose new story elements, anomalies, or hidden protocols.  
+4. **Tomorrow’s transmission** will credit today’s solvers and lore contributors by GitHub username.
 
 ---
 
 ## Hall of Fame  
 
-*No solvers have been recorded yet.*  
-
----
-
-## Credits  
-
-*No new solvers or lore suggesters in the last 24 hours.*  
+*(no entries yet)*  
 
 ---  
 
-*The network waits. Will your code be the key to awaken it, or will silence swallow another day?*
+## Day 269 Puzzle — Cipher  
+
+The network has finally emitted a fragment of encoded data. Your task is to restore the original transmission.
+
+```
+WKH YRLG ZKLVSHUV WKURXJK WKH VWDUV
+```
+
+*The relay frequency mentioned in the previous logs is a vital hint.*  
+
+---
+
+### Hints (unlock progressively)
+
+1. The relay frequency mentioned earlier is **3**.  
+2. The cipher is a **Caesar shift**; each letter has been moved forward by that number.  
+3. Shift each letter **three positions backward** to reveal the message.
+
+---  
+
+*May the light of the stars guide your decryption.*
