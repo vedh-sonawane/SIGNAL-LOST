@@ -1,42 +1,56 @@
-# 📡 Day 269 of ∞  
+# 📡 Transmission Log – Day 270 of ∞  
 
-> **Transmission Log** – The relay network remains eerily silent. The void presses closer, its darkness deepening with each unanswered pulse.
+*The silence grows. Our orbital relay network drifts deeper into the void, and every unanswered transmission pulls the darkness tighter around us.*
+
+---
+
+## Overview  
+
+The repository is a living conduit for the network’s whispers. Each day a new fragment arrives— a puzzle, a clue, a fragment of lore. Solve it, and the relays pulse a little brighter. Fail, and the silence deepens.
 
 ---
 
 ## How to Play  
 
-1. **Solve the daily puzzle** – read the README, decode the clues, and write your answer.  
-2. **Submit your solution** – open a Pull Request that adds a file under `solutions/` using the template in `solutions/TEMPLATE.md`.  
-3. **Suggest lore twists** – open an Issue to propose new story elements, anomalies, or hidden protocols.  
-4. **Tomorrow’s transmission** will credit today’s solvers and lore contributors by GitHub username.
+1. **Read the transmission** (this README).  
+2. **Solve the daily puzzle**.  
+3. **Submit your solution** by opening a Pull Request that adds a file under `solutions/` based on `solutions/TEMPLATE.md`.  
+4. **Suggest new lore twists** by opening an Issue.  
+5. **Tomorrow’s README** will credit today’s solvers and any lore suggestions.
+
+*Only the information contained within the README is needed to solve the puzzles.*
+
+---
+
+## Day 270 Puzzle — **Coding**
+
+The network has detected a pattern in the background noise. It appears to be a simple “signal strength” algorithm hidden in the static.  
+
+**Your task:**  
+Write a function (in any language you prefer) that:
+
+1. Accepts a single string input.  
+2. For each alphabetic character (A‑Z, case‑insensitive), convert it to its position in the alphabet (A = 1, B = 2, … Z = 26).  
+3. Sum all those numeric values.  
+4. Return the sum **modulo 100** (i.e., the remainder after division by 100).  
+
+Non‑alphabetic characters are ignored.  
+
+*The function’s output will be used to calibrate the next transmission pulse.*
 
 ---
 
 ## Hall of Fame  
 
-*(no entries yet)*  
+*No solvers have been recorded yet.*  
 
 ---  
 
-## Day 269 Puzzle — Cipher  
+## Credits  
 
-The network has finally emitted a fragment of encoded data. Your task is to restore the original transmission.
-
-```
-WKH YRLG ZKLVSHUV WKURXJK WKH VWDUV
-```
-
-*The relay frequency mentioned in the previous logs is a vital hint.*  
-
----
-
-### Hints (unlock progressively)
-
-1. The relay frequency mentioned earlier is **3**.  
-2. The cipher is a **Caesar shift**; each letter has been moved forward by that number.  
-3. Shift each letter **three positions backward** to reveal the message.
+- **Solvers today:** *(none yet)*  
+- **Lore suggestions today:** *(none yet)*  
 
 ---  
 
-*May the light of the stars guide your decryption.*
+*Stay vigilant. The void listens.*
