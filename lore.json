@@ -1,8 +1,8 @@
 {
-  "day": 272,
+  "day": 273,
   "story_summary": "The relay network stays silent, the previous cipher remains unsolved, and tension rises as the void deepens.",
-  "last_challenge": "Decode the ROT13 cipher: 'QB ABG GHEF GUR FVY RAPR'.",
-  "last_challenge_type": "cipher",
+  "last_challenge": "Write a program that reads the eight 8‑bit binary packets '01001000 01100101 01101100 01101100 01101111' and outputs the decoded ASCII message.",
+  "last_challenge_type": "coding",
   "last_challenge_solved": false,
   "total_solvers": 3,
   "solver_hall_of_fame": []
